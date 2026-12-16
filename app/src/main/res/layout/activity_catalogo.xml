@@ -1,0 +1,367 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ScrollView para poder bajar con el dedo en el emulador -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAF6F2"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:gravity="center"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="4dp"
+            android:text="Catálogo de Joyas"
+            android:textColor="#3D3938"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:gravity="center"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:text="Piezas artesanales elaboradas con tus recuerdos"
+            android:textColor="#3D3938"
+            android:textSize="14sp" />
+
+        <!-- Tarjeta 1 -->
+        <LinearLayout
+            android:id="@+id/cardColganteCorazon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:background="#E6C2C6"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="12dp">
+
+            <ImageView
+                android:layout_width="76dp"
+                android:layout_height="76dp"
+                android:layout_marginEnd="14dp"
+                android:contentDescription="Colgante Corazón"
+                android:scaleType="centerCrop"
+                android:src="@drawable/colgante_corazon3"/>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="Colgante Corazón"
+                    android:textColor="#3D3938"
+                    android:textSize="18sp"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="Encapsulado artesanal · 85,00 €"
+                    android:textColor="#3D3938"
+                    android:textSize="14sp" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- Tarjeta 2 -->
+        <LinearLayout
+            android:id="@+id/cardColganteBala"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:background="#B8D0EB"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="12dp">
+
+            <ImageView
+                android:layout_width="76dp"
+                android:layout_height="76dp"
+                android:layout_marginEnd="14dp"
+                android:contentDescription="Colgante bala"
+                android:scaleType="centerCrop"
+                android:src="@drawable/colgante_bala_leche"/>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Colgante bala"
+                android:textColor="#3D3938"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Diseño minimalista · 75,00 €"
+                android:textColor="#3D3938"
+                android:textSize="15sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Tarjeta 3 -->
+        <LinearLayout
+            android:id="@+id/cardAlianza"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:background="#E6C2C6"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="12dp">
+
+            <ImageView
+                android:layout_width="76dp"
+                android:layout_height="76dp"
+                android:layout_marginEnd="14dp"
+                android:contentDescription="Alianza"
+                android:scaleType="centerCrop"
+                android:src="@drawable/alianza2"/>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Alianza"
+                android:textColor="#3D3938"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Plata de Ley 925 · 210,00 €"
+                android:textColor="#3D3938"
+                android:textSize="15sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Tarjeta 4 -->
+        <LinearLayout
+            android:id="@+id/cardCharm"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:background="#B8D0EB"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="12dp">
+
+            <ImageView
+                android:layout_width="76dp"
+                android:layout_height="76dp"
+                android:layout_marginEnd="14dp"
+                android:contentDescription="Charm"
+                android:scaleType="centerCrop"
+                android:src="@drawable/charm_leche" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Charm"
+                android:textColor="#3D3938"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Ojales en Plata de Ley 925 · 85,00 €"
+                android:textColor="#3D3938"
+                android:textSize="15sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Tarjeta 5 -->
+        <LinearLayout
+            android:id="@+id/cardColganteLuna"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:background="#E6C2C6"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="12dp">
+
+            <ImageView
+                android:layout_width="76dp"
+                android:layout_height="76dp"
+                android:layout_marginEnd="14dp"
+                android:contentDescription="Colgante Luna"
+                android:scaleType="centerCrop"
+                android:src="@drawable/colgante_luna" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Colgante Luna"
+                android:textColor="#3D3938"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Diseño elegante · 85,00 €"
+                android:textColor="#3D3938"
+                android:textSize="15sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+
+        <!-- Tarjeta 6 -->
+        <LinearLayout
+            android:id="@+id/cardColganteInicial"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:background="#B8D0EB"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="12dp">
+
+            <ImageView
+                android:layout_width="76dp"
+                android:layout_height="76dp"
+                android:layout_marginEnd="14dp"
+                android:contentDescription="Colgante Inicial"
+                android:scaleType="centerCrop"
+                android:src="@drawable/colgante_inicial" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Colgante Inicial"
+                android:textColor="#3D3938"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Totalmente personalizado · 85,00 €"
+                android:textColor="#3D3938"
+                android:textSize="15sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Tarjeta 7 -->
+        <LinearLayout
+            android:id="@+id/cardColganteNombre"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:background="#E6C2C6"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="12dp">
+
+            <ImageView
+                android:layout_width="76dp"
+                android:layout_height="76dp"
+                android:layout_marginEnd="14dp"
+                android:contentDescription="Colgante Nombre"
+                android:scaleType="centerCrop"
+                android:src="@drawable/colgante_nombre" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Colgante Nombre"
+                    android:textColor="#3D3938"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="Hecho a mano con nombre · 90,00 €"
+                    android:textColor="#3D3938"
+                    android:textSize="15sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Botón para enviar o gestionar el envío -->
+        <Button
+            android:id="@+id/btnGestionEnvio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="20dp"
+            android:backgroundTint="#4A5D73"
+            android:padding="14dp"
+            android:text="Cómo enviar tu muestra"
+            android:textColor="#FAF6F2"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <!-- Botón para volver atrás a la pantalla principal -->
+        <Button
+            android:id="@+id/btnVolverCatalogo"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:padding="14dp"
+            android:text="Volver atrás"
+            android:textColor="#3D3938"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+</ScrollView>

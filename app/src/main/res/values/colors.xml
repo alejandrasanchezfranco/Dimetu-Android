@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Paleta DiMETÚ Joyas Maternales -->
+    <color name="fondo_crema">#FAF6F2</color>
+    <color name="rosa_empolvado">#E6C2C6</color>
+    <color name="rosa_oscuro_texto">#9E6B70</color>
+    <color name="azul_pastel">#B8D0EB</color>
+    <color name="texto_principal">#3D3938</color>
+    <color name="texto_secundario">#6E6866</color>
+</resources>

@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAF6F2"
+    android:padding="18dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="6dp"
+            android:gravity="center"
+            android:text="Preparación y envío de muestras"
+            android:textColor="#3D3938"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="18dp"
+            android:gravity="center"
+            android:text="Guía sencilla para proteger tu recuerdo antes de enviarlo a DIMETÚ"
+            android:textColor="#3D3938"
+            android:textSize="14sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="14dp"
+            android:background="#E6C2C6"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="6dp"
+                android:text="Cómo preparar cada muestra"
+                android:textColor="#3D3938"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:lineSpacingExtra="5dp"
+                android:text="• Leche materna: 10 ml en bolsa zip, dentro de un bote de orina precintado y en sobre acolchado.\n• Cabello: mechón de 2–3 cm (unido con celo) en bolsita de plástico dentro de sobre acolchado.\n• Cordón umbilical: entero envuelto en gasa o papel, en bolsa hermética dentro de caja dura o sobre acolchado.\n• Cenizas: una cucharada sopera en recipiente, dentro de caja dura o sobre acolchado.\n• Dientes: bien limpios en bolsita dentro de caja dura o sobre acolchado."
+                android:textColor="#3D3938"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:background="#E6C2C6"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="6dp"
+                android:text="Embalaje y envío a Cádiz"
+                android:textColor="#3D3938"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:lineSpacingExtra="5dp"
+                android:text="• Identificación: incluye siempre tu número de pedido y nombre completo en el paquete.\n• Embalaje: usa sobres acolchados o cajas rígidas (nunca cajas de cartón simples).\n• Dirección de envío certificado: C/ Utrera 4, 1ª Dcha, CP 11006, Cádiz."
+                android:textColor="#3D3938"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnIrCatalogoDesdeGuia"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:backgroundTint="#4A5D73"
+            android:padding="14dp"
+            android:text="Ver catálogo de joyas"
+            android:textColor="#FAF6F2"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnVolverDesdeGuia"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="14dp"
+            android:text="Volver atrás"
+            android:textColor="#3D3938"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+</ScrollView>

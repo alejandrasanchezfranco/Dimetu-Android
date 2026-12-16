@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAF6F2"
+    android:padding="18dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="6dp"
+            android:gravity="center"
+            android:text="Resumen y pago del pedido"
+            android:textColor="#3D3938"
+            android:textSize="23sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="18dp"
+            android:gravity="center"
+            android:text="Revisa los detalles de tu pieza artesanal DIMETÚ antes de confirmar"
+            android:textColor="#3D3938"
+            android:textSize="14sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="18dp"
+            android:background="#E6C2C6"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/tvPagoJoya"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Joya: -"
+                android:textColor="#3D3938"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvPagoMuestra"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Tipo de muestra: -"
+                android:textColor="#3D3938"
+                android:textSize="15sp" />
+
+            <TextView
+                android:id="@+id/tvPagoGrabado"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Grabado / nota: -"
+                android:textColor="#3D3938"
+                android:textSize="15sp" />
+
+            <TextView
+                android:id="@+id/tvPagoEnvio"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Forma de envío: -"
+                android:textColor="#3D3938"
+                android:textSize="15sp" />
+
+            <TextView
+                android:id="@+id/tvPagoTotal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:text="Total a pagar: 0,00 €"
+                android:textColor="#3D3938"
+                android:textSize="19sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:text="Método de pago"
+            android:textColor="#3D3938"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <RadioGroup
+            android:id="@+id/rgMetodoPago"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="18dp"
+            android:orientation="vertical">
+
+            <RadioButton
+                android:id="@+id/rbTarjeta"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:checked="true"
+                android:text="Tarjeta de crédito / débito"
+                android:textColor="#3D3938"
+                android:textSize="15sp" />
+
+            <RadioButton
+                android:id="@+id/rbBizum"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Bizum"
+                android:textColor="#3D3938"
+                android:textSize="15sp" />
+
+            <RadioButton
+                android:id="@+id/rbTransferencia"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Transferencia bancaria"
+                android:textColor="#3D3938"
+                android:textSize="15sp" />
+        </RadioGroup>
+
+        <TextView
+            android:id="@+id/tvEstadoPago"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="14dp"
+            android:gravity="center"
+            android:text=""
+            android:textColor="#3D3938"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnConfirmarPago"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:backgroundTint="#4A5D73"
+            android:padding="14dp"
+            android:text="Confirmar y realizar pago"
+            android:textColor="#FAF6F2"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnSeguirComprandoPago"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:backgroundTint="#C8DAF0"
+            android:padding="14dp"
+            android:text="Seguir comprando"
+            android:textColor="#3D3938"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnVolverPago"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="14dp"
+            android:text="Volver atrás"
+            android:textColor="#3D3938"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnVolverInicioPago"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:padding="14dp"
+            android:text="Volver al inicio"
+            android:textColor="#3D3938"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+</ScrollView>

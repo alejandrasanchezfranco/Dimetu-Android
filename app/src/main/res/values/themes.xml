@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://android.com">
+    <style name="Base.Theme.DimetuJoyasMaternales" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/rosa_empolvado</item>
+        <item name="colorOnPrimary">@color/texto_principal</item>
+        <item name="android:windowBackground">@color/fondo_crema</item>
+        <item name="android:statusBarColor">@color/rosa_empolvado</item>
+    </style>
+
+    <style name="Theme.DimetuJoyasMaternales" parent="Base.Theme.DimetuJoyasMaternales" />
+</resources>

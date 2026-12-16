@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fondo_crema"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="28dp">
+
+    <ImageView
+        android:id="@+id/imgLogoInicio"
+        android:layout_width="220dp"
+        android:layout_height="120dp"
+        android:layout_marginBottom="16dp"
+        android:contentDescription="Logo DiMETÚ Joyas Maternales"
+        android:scaleType="fitCenter"
+        android:src="@drawable/logo_dimetu" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:fontFamily="serif"
+        android:gravity="center"
+        android:text="La Vida es una Colección de Momentos."
+        android:textColor="@color/texto_principal"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="40dp"
+        android:gravity="center"
+        android:lineSpacingExtra="4dp"
+        android:text="Transformamos tus recuerdos más puros en joyas biológicas únicas y artesanales."
+        android:textColor="@color/texto_secundario"
+        android:textSize="15sp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnVerCatalogo"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginBottom="16dp"
+        android:backgroundTint="@color/rosa_empolvado"
+        android:text="Explorar Catálogo de Joyas"
+        android:textColor="@color/texto_principal"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:cornerRadius="16dp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnGuiaEnvio"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginBottom="16dp"
+        android:backgroundTint="@color/azul_pastel"
+        android:text="Guía de Preparación y Envío"
+        android:textColor="@color/texto_principal"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:cornerRadius="16dp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnMisPedidos"
+        style="@style/Widget.Material3.Button.OutlinedButton"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="Mis Pedidos Realizados"
+        android:textColor="@color/rosa_oscuro_texto"
+        android:textSize="15sp"
+        app:cornerRadius="16dp"
+        app:strokeColor="@color/rosa_empolvado"
+        app:strokeWidth="2dp" />
+
+    <Button
+        android:id="@+id/btnUbicacionTaller"
+        style="@style/Widget.Material3.Button.OutlinedButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:padding="13dp"
+        android:text="Taller en Cádiz · Calle Utrera, 4"
+        android:textColor="#3D3938"
+        android:textSize="14sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="36dp"
+        android:text="Taller artesanal en Cádiz · www.dimetujoyasmaternales.es"
+        android:textColor="@color/texto_secundario"
+        android:textSize="12sp" />
+
+</LinearLayout>

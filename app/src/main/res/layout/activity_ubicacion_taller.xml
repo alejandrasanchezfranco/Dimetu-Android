@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAF6F2"
+    android:padding="22dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Cabecera elegante con identidad DIMETÚ -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="center"
+            android:letterSpacing="0.14"
+            android:text="DIMETÚ"
+            android:textColor="#9C7A82"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:layout_marginBottom="22dp"
+            android:gravity="center"
+            android:letterSpacing="0.08"
+            android:text="JOYAS MATERNALES · TALLER EN CÁDIZ"
+            android:textColor="#6E6663"
+            android:textSize="11sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="6dp"
+            android:gravity="center"
+            android:text="Ubicación del Taller"
+            android:textColor="#3D3938"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:gravity="center"
+            android:text="Espacio artesanal para recogida, entrega de muestras y asesoramiento"
+            android:textColor="#6E6663"
+            android:textSize="14sp" />
+
+        <!-- Tarjeta con la dirección exacta -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:background="#E6C2C6"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="6dp"
+                android:letterSpacing="0.06"
+                android:text="DIMETÚ · TALLER ARTESANAL"
+                android:textColor="#4A5D73"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="4dp"
+                android:text="Calle Utrera, 4 · 1.º derecha"
+                android:textColor="#3D3938"
+                android:textSize="17sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:text="CP 11008 · Cádiz"
+                android:textColor="#3D3938"
+                android:textSize="15sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:lineSpacingExtra="4dp"
+                android:text="Cita previa para entrega de muestras maternas o conmemorativas y seguimiento de piezas personalizadas."
+                android:textColor="#3D3938"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <!-- Mensaje de apoyo si no hubiera app de mapas instalada -->
+        <TextView
+            android:id="@+id/tvEstadoMapa"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="14dp"
+            android:gravity="center"
+            android:text=""
+            android:textColor="#4A5D73"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:visibility="gone" />
+
+        <!-- Botón principal para abrir Google Maps -->
+        <Button
+            android:id="@+id/btnAbrirGoogleMaps"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:backgroundTint="#4A5D73"
+            android:padding="14dp"
+            android:text="Ver en Google Maps"
+            android:textColor="#FAF6F2"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <!-- Botón secundario para volver -->
+        <Button
+            android:id="@+id/btnVolverUbicacion"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="14dp"
+            android:text="Volver"
+            android:textColor="#3D3938"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+</ScrollView>
